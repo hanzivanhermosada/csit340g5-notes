@@ -23,4 +23,10 @@ export default defineConfig([
       'react/jsx-uses-vars': 'error',
     },
   },
+  {
+    files: ['server/**/*.js'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
 ])
